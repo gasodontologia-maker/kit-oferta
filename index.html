@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pedido confirmado | Consultório Próspero</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--verde:#1F3A2E;--marfim:#F7F4EF;--grafite:#1F1C18;--argila:#A87C5F;--areia:#CFC6B8;--verdeclaro:#E9EEEA}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--marfim);color:var(--grafite);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
+  .top{background:var(--verde);color:var(--marfim);text-align:center;padding:14px 16px;font-size:14px;letter-spacing:.08em}
+  .top b{font-weight:600}
+  main{max-width:680px;margin:0 auto;padding:40px 20px 56px}
+  h1{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:40px;line-height:1.15;margin:0 0 12px;color:var(--verde)}
+  h2{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:28px;line-height:1.25;margin:32px 0 12px;color:var(--verde)}
+  .acento{color:var(--argila)}
+  .lead{font-size:19px}
+  ul{list-style:none;padding:0;margin:16px 0}
+  li{background:#fff;border:1px solid var(--areia);border-radius:10px;padding:14px 16px;margin:10px 0}
+  li b{color:var(--verde)}
+  .preco{background:var(--verde);color:var(--marfim);border-radius:14px;padding:24px 20px;text-align:center;margin:32px 0 20px}
+  .preco .de{font-size:15px;opacity:.85}
+  .preco .por{font-family:"Cormorant Garamond",serif;font-size:46px;line-height:1.1;margin:6px 0}
+  .preco .por span{color:#F8DCC5}
+  #hotmart-sales-funnel{margin:8px 0 24px;min-height:60px}
+  .nota{font-size:14px;color:#5b554d;text-align:center}
+  footer{border-top:1px solid var(--areia);text-align:center;font-size:13px;color:#5b554d;padding:20px}
+  @media (max-width:480px){h1{font-size:32px}.preco .por{font-size:38px}}
+</style>
+</head>
+<body>
+<div class="top"><b>PEDIDO CONFIRMADO.</b> Antes de sair, veja isto.</div>
+<main>
+  <h1>Você vai saber quanto cobrar. Agora descubra <span class="acento">para onde vai o dinheiro</span> que entra.</h1>
+  <p class="lead">A Planilha de Precificação mostra se cada procedimento dá lucro. Mas consultório com preço certo ainda pode fechar o mês no vermelho: parcelamentos que entram em 12 meses, contas que vencem antes, pró-labore retirado sem saber se havia caixa.</p>
+
+  <h2>O Kit Gestão Financeira completa o quadro</h2>
+  <ul>
+    <li><b>Fluxo de caixa:</b> com recebimentos parcelados de cartão distribuídos mês a mês.</li>
+    <li><b>DRE simplificado:</b> faturamento, custos, impostos e lucro real do mês, em uma página.</li>
+    <li><b>Ponto de equilíbrio:</b> quanto você precisa faturar por mês para pagar tudo, inclusive o seu pró-labore.</li>
+    <li><b>Guia PDF de 29 páginas</b> explicando, passo a passo, como preencher e ler cada planilha.</li>
+  </ul>
+  <p>Funciona junto com a planilha que você acabou de comprar: você usa os mesmos números de custo e preço para enxergar o mês inteiro.</p>
+
+  <div class="preco">
+    <div class="de">R$ 97 na oferta normal do Kit</div>
+    <div class="por">Nesta página: <span>R$ 67</span></div>
+    <div class="de">Adicione com um clique, sem digitar o cartão de novo.</div>
+  </div>
+
+  <!-- HOTMART - Sales Funnel Widget -->
+  <div id="hotmart-sales-funnel"></div>
+  <script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+  <script>
+    checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')
+  </script>
+  <!-- HOTMART - Sales Funnel Widget -->
+
+  <p class="nota">Mesma garantia de 7 dias. Acesso enviado no mesmo e-mail da sua compra.</p>
+</main>
+<footer>Consultório Próspero. Material educativo de gestão.</footer>
+</body>
+</html>
