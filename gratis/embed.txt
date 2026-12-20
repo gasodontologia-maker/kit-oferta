@@ -1,0 +1,19 @@
+<style></style>
+  <form klicksend-form-id='jrukW30' autocomplete='off'  method="post" action="//handler.send.hotmart.com/subscription/jrukW30?hotfeature=53">
+      <input type="email" autocomplete="off" name="email" id="email" placeholder="Email" value="" required>
+  <input type="text" autocomplete="off" name="first_name" id="first_name" placeholder="Primeiro Nome" value="" >
+<div klicksend-gdpr-text style="font-size: 10px; color: #86919a; margin-bottom: 5px; text-align: left;"><p> Esses dados serão utilizados para entrarmos em contato com você e disponibilizarmos mais conteúdos e ofertas. Caso você não queira mais receber os nosso emails, cada email que você receber, incluirá ao final, um link que poderá ser usado para remover o seu email da nossa lista de distribuição. </p><p> Para mais informações, acesse:<a href="https://hotmart.com/pt-br/legal/privacidade-de-dados/" target="_blank" rel="noopener">https://hotmart.com/pt-br/legal/privacidade-de-dados/</a> </p> </div><div style='width: 100%; display: flex'>  <input type="checkbox" autocomplete="off" name="gdpr" id="gdpr" placeholder="Concordo em receber os e-mails" value="Concordo em receber os e-mails" required> <label for="gdpr"> Concordo em receber os e-mails </label></div>
+    <div style="position: absolute; left: -5000px;" aria-hidden="true">
+    <input type="text" autocomplete='new-password' name="b_jrukW30" tabindex="-1" value="">
+  </div>
+    <button klicksend-form-submit-id='jrukW30' >Enviar</button>
+    <script>
+    var pageParams = new URLSearchParams(window.location.search);
+    var form = document.querySelector('form[klicksend-form-id="jrukW30"]');
+    var formActionUrl = new URL(form.action);
+    var formActionSearchParams = formActionUrl.searchParams.size > 0 ? formActionUrl.searchParams.toString() + '&' : '';
+    var combinedParams = formActionSearchParams + pageParams.toString();
+
+    form.action = formActionUrl.origin + formActionUrl.pathname + '?' + combinedParams;
+  </script>
+  </form>
