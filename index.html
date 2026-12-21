@@ -5,31 +5,88 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Pedido confirmado | Consultório Próspero</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{--verde:#1F3A2E;--marfim:#F7F4EF;--grafite:#1F1C18;--argila:#A87C5F;--areia:#CFC6B8;--verdeclaro:#E9EEEA}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--marfim);color:var(--grafite);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
-  .top{background:var(--verde);color:var(--marfim);text-align:center;padding:14px 16px;font-size:14px;letter-spacing:.08em}
-  .top b{font-weight:600}
-  main{max-width:680px;margin:0 auto;padding:40px 20px 56px}
-  h1{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:40px;line-height:1.15;margin:0 0 12px;color:var(--verde)}
-  h2{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:28px;line-height:1.25;margin:32px 0 12px;color:var(--verde)}
-  .acento{color:var(--argila)}
-  .lead{font-size:19px}
-  ul{list-style:none;padding:0;margin:16px 0}
-  li{background:#fff;border:1px solid var(--areia);border-radius:10px;padding:14px 16px;margin:10px 0}
-  li b{color:var(--verde)}
-  .preco{background:var(--verde);color:var(--marfim);border-radius:14px;padding:24px 20px;text-align:center;margin:32px 0 20px}
-  .preco .de{font-size:15px;opacity:.85}
-  .preco .por{font-family:"Cormorant Garamond",serif;font-size:46px;line-height:1.1;margin:6px 0}
-  .preco .por span{color:#F8DCC5}
-  #hotmart-sales-funnel{margin:8px 0 24px;min-height:60px}
-  .nota{font-size:14px;color:#5b554d;text-align:center}
-  footer{border-top:1px solid var(--areia);text-align:center;font-size:13px;color:#5b554d;padding:20px}
-  @media (max-width:480px){h1{font-size:32px}.preco .por{font-size:38px}}
+@font-face{font-family:Cormorant;src:url(assets/cormorant.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/inter-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--verde:#1F3A2E;--marfim:#F4F1EA;--grafite:#1F1C18;--argila:#B07A57;--argila2:#C98D66;--areia:#CFC6B8;--claro:#E9EEEA;--pessego:#F8DCC5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--marfim);color:var(--grafite);font:400 17px/1.55 Inter,system-ui,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+b{font-weight:600}
+img{height:auto}
+h1,h2,h3,.num,.par,.box{font-variant-numeric:lining-nums}
+.ok{background:var(--pessego);text-align:center;padding:11px 18px;font-size:15px}
+.hero{background:var(--verde);color:var(--marfim);padding:26px 0 40px}
+.logo{height:44px;width:auto;display:block;margin:0 0 26px -4px}
+.hero .g{display:grid;gap:30px}
+h1{font-size:clamp(41px,6.2vw,66px)}
+h1 em{font-style:normal;color:var(--argila2)}
+.sub{font-size:18px;margin-top:18px;max-width:34em}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:Inter,sans-serif;fill:var(--marfim)}
+.m{font-size:14px;text-anchor:middle}
+.v{font-size:21px;font-weight:600;text-anchor:middle;fill:var(--pessego)!important}
+.z{font-size:14px}
+.b{transform-origin:0 68px;animation:cai .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes cai{from{transform:scaleY(0)}}
+@media (prefers-reduced-motion:reduce){.b{animation:none}html{scroll-behavior:auto}}
+.cap{font-size:14px;margin-top:12px;color:#d8ddd6}
+.ir{display:inline-block;margin-top:26px;background:var(--pessego);color:var(--grafite);font-weight:600;font-size:18px;text-decoration:none;padding:16px 26px;border-radius:6px}
+.ir:focus-visible{outline:3px solid var(--marfim);outline-offset:3px}
+section{padding:60px 0}
+h2{font-size:clamp(34px,4.6vw,50px);color:var(--verde)}
+.lead{font-size:18px;margin-top:16px;max-width:36em}
+.q{display:grid;gap:18px;padding:32px 0;border-top:1px solid var(--areia)}
+.q:first-of-type{margin-top:34px}
+.q h3{font-size:32px;color:var(--verde)}
+.q p{margin-top:10px;max-width:32em}
+.aba{color:#8a5a3b;font-weight:600;font-size:15px}
+table{width:100%;border-collapse:collapse;background:#FBF9F5;font-size:16px;font-variant-numeric:tabular-nums}
+td{padding:11px 14px;border-bottom:1px solid var(--areia)}
+td:last-child{text-align:right;white-space:nowrap}
+tr.n td:last-child{background:var(--argila);color:#fff;font-weight:600}
+tr.n td:last-child{background:#8a5a3b}
+tr.t td{background:var(--verde);color:var(--marfim);font-weight:600;border:0}
+.num{background:var(--verde);color:var(--marfim);padding:24px}
+.num strong{display:block;font:400 54px/1 Cormorant,serif;font-variant-numeric:lining-nums;color:var(--pessego);margin:6px 0 8px}
+.guia{width:200px;display:block;box-shadow:0 10px 26px rgba(31,28,24,.22)}
+.junto{background:var(--claro)}
+.par{display:grid;gap:14px;margin-top:30px}
+.par div{padding:24px;background:var(--marfim)}
+.par div+div{background:var(--verde);color:var(--marfim)}
+.par small{font-size:15px;font-weight:600}
+.par p{font:400 29px/1.15 Cormorant,serif;margin-top:8px}
+.of{background:var(--verde);color:var(--marfim)}
+.of h2{color:var(--marfim)}
+.of .g{display:grid;gap:34px}
+.of ul{margin:24px 0 0;padding:0;list-style:none}
+.of li{padding:12px 0 12px 32px;border-top:1px solid rgba(244,241,234,.25);position:relative}
+.of li:before{content:"";position:absolute;left:4px;top:17px;width:7px;height:13px;border:solid var(--argila2);border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
+.foto{margin-top:26px}
+.foto .f{width:100%;display:block}
+.box{background:var(--marfim);color:var(--grafite);padding:30px 22px;border-radius:8px;align-self:start;scroll-margin-top:16px}
+.box .p{font:400 92px/.95 Cormorant,serif;color:var(--verde);font-feature-settings:"lnum";margin:8px 0 10px;white-space:nowrap}
+.box .p span{font-size:44px;vertical-align:.52em;margin-right:6px}
+#hotmart-sales-funnel{margin:22px 0 16px;min-height:60px}
+.nota{font-size:15px}
+.nota+.nota{margin-top:8px}
+dl{margin:26px 0 0}
+dt{font-weight:600;border-top:1px solid var(--areia);padding-top:18px}
+dd{margin:6px 0 18px;max-width:42em}
+footer{border-top:1px solid var(--areia);font-size:14px;padding:22px;text-align:center}
+@media (min-width:820px){
+ .hero{padding:34px 0 68px}
+ .hero .g{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+ section{padding:84px 0}
+ .q{grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:44px 0}
+ .par{grid-template-columns:1fr 1fr}
+ .of .g{grid-template-columns:1.15fr 1fr;gap:56px}
+ .box{padding:38px 34px}
+}
 </style>
 <!-- Meta Pixel -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -38,25 +95,71 @@ fbq('init','1897781338237293');fbq('track','PageView');fbq('track','ViewContent'
 <!-- End Meta Pixel -->
 </head>
 <body>
-<div class="top"><b>PEDIDO CONFIRMADO.</b> Antes de sair, veja isto.</div>
-<main>
-  <h1>Você vai saber quanto cobrar. Agora descubra <span class="acento">para onde vai o dinheiro</span> que entra.</h1>
-  <p class="lead">A Planilha de Precificação mostra se cada procedimento dá lucro. Mas consultório com preço certo ainda pode fechar o mês no vermelho: parcelamentos que entram em 12 meses, contas que vencem antes, pró-labore retirado sem saber se havia caixa.</p>
+<p class="ok"><b>Compra confirmada.</b> O acesso à sua planilha chega por e-mail.</p>
 
-  <h2>O Kit Gestão Financeira completa o quadro</h2>
-  <ul>
-    <li><b>Fluxo de caixa:</b> com recebimentos parcelados de cartão distribuídos mês a mês.</li>
-    <li><b>DRE simplificado:</b> faturamento, custos, impostos e lucro real do mês, em uma página.</li>
-    <li><b>Ponto de equilíbrio:</b> quanto você precisa faturar por mês para pagar tudo, inclusive o seu pró-labore.</li>
-    <li><b>Guia PDF de 29 páginas</b> explicando, passo a passo, como preencher e ler cada planilha.</li>
-  </ul>
-  <p>Funciona junto com a planilha que você acabou de comprar: você usa os mesmos números de custo e preço para enxergar o mês inteiro.</p>
-
-  <div class="preco">
-    <div class="de">R$ 97 na oferta normal do Kit</div>
-    <div class="por">Nesta página: <span>R$ 67</span></div>
-    <div class="de">Adicione com um clique, sem digitar o cartão de novo.</div>
+<header class="hero"><div class="w">
+  <img class="logo" src="assets/logo.svg" alt="Consultório Próspero">
+  <div class="g">
+    <div>
+      <h1>Este consultório deu lucro o ano todo. E passou <em>10 meses no vermelho.</em></h1>
+      <p class="sub">Os preços estavam certos. O problema foi o parcelado: as contas venceram antes de o dinheiro do cartão cair. O Kit Gestão Financeira mostra esse buraco antes de ele chegar.</p>
+      <a class="ir" href="#oferta">Ver o Kit por R$ 67</a>
+    </div>
+    <div class="chart">
+      <svg viewBox="0 0 460 298" role="img" aria-label="Saldo da conta mês a mês: positivo em janeiro e dezembro, negativo de fevereiro a novembro, com o pior ponto em junho, menos 24.370 reais"><rect x="4.7" y="40.2" width="29" height="25.8" fill="#F4F1EA"/><text x="19.2" y="294" class="m">jan</text><rect class="b" style="animation-delay:50ms" x="43.0" y="68" width="29" height="49.2" fill="#C98D66"/><text x="57.5" y="294" class="m">fev</text><rect class="b" style="animation-delay:100ms" x="81.3" y="68" width="29" height="103.6" fill="#C98D66"/><text x="95.8" y="294" class="m">mar</text><rect class="b" style="animation-delay:150ms" x="119.7" y="68" width="29" height="138.6" fill="#C98D66"/><text x="134.2" y="294" class="m">abr</text><rect class="b" style="animation-delay:200ms" x="158.0" y="68" width="29" height="161.9" fill="#C98D66"/><text x="172.5" y="294" class="m">mai</text><rect class="b" style="animation-delay:250ms" x="196.3" y="68" width="29" height="170.0" fill="#C98D66"/><text x="210.8" y="294" class="m">jun</text><rect class="b" style="animation-delay:300ms" x="234.7" y="68" width="29" height="169.4" fill="#C98D66"/><text x="249.2" y="294" class="m">jul</text><rect class="b" style="animation-delay:350ms" x="273.0" y="68" width="29" height="150.7" fill="#C98D66"/><text x="287.5" y="294" class="m">ago</text><rect class="b" style="animation-delay:400ms" x="311.3" y="68" width="29" height="113.9" fill="#C98D66"/><text x="325.8" y="294" class="m">set</text><rect class="b" style="animation-delay:450ms" x="349.7" y="68" width="29" height="58.6" fill="#C98D66"/><text x="364.2" y="294" class="m">out</text><rect class="b" style="animation-delay:500ms" x="388.0" y="68" width="29" height="3.8" fill="#C98D66"/><text x="402.5" y="294" class="m">nov</text><rect x="426.3" y="20.8" width="29" height="45.2" fill="#F4F1EA"/><text x="440.8" y="294" class="m">dez</text><text x="210.8" y="260" class="v">−R$ 24.370</text><line x1="0" x2="460" y1="67" y2="67" stroke="#F4F1EA" stroke-width="2"/><text x="458" y="13" class="z" text-anchor="end">no azul</text><text x="2" y="231" class="z">no vermelho</text></svg>
+      <p class="cap">Saldo da conta no fim de cada mês. Consultório ilustrativo de 2 cadeiras, o exemplo que vem no Kit, na opção sem antecipar o cartão. Lucro no ano: R$&nbsp;65.081.</p>
+    </div>
   </div>
+</div></header>
+
+<section><div class="w">
+  <h2>O Kit responde três perguntas sobre o seu consultório</h2>
+  <p class="lead">É uma planilha pronta e um guia. Você lança as vendas e as despesas do mês, e ela faz as contas. Os números abaixo são do mesmo consultório de exemplo.</p>
+
+  <div class="q">
+    <div><span class="aba">Fluxo de caixa</span><h3>Vai faltar dinheiro em algum mês?</h3>
+      <p>Você informa a venda e em quantas vezes o paciente parcelou. O Kit distribui as parcelas nos meses certos e destaca quando a conta fica negativa.</p></div>
+    <table><tr><td>Janeiro</td><td>R$ 3.693</td></tr><tr class="n"><td>Fevereiro</td><td>−R$ 7.059</td></tr><tr class="n"><td>Março</td><td>−R$ 14.846</td></tr></table>
+  </div>
+  <div class="q">
+    <div><span class="aba">Resultado do mês (DRE)</span><h3>Sobrou lucro depois de pagar tudo, inclusive você?</h3>
+      <p>Faturamento menos impostos, taxas, laboratório, material, equipe e o seu <span style="white-space:nowrap">pró-labore</span>. O que resta é o lucro de verdade, em uma página.</p></div>
+    <table><tr><td>Faturamento de abril</td><td>R$ 58.000</td></tr><tr><td>Impostos e taxas do cartão</td><td>−R$ 4.759</td></tr><tr><td>Material, laboratório, comissões</td><td>−R$ 17.400</td></tr><tr><td>Custos fixos e <span style="white-space:nowrap">pró-labore</span></td><td>−R$ 30.420</td></tr><tr class="t"><td>Lucro do mês</td><td>R$ 5.421</td></tr></table>
+  </div>
+  <div class="q">
+    <div><span class="aba">Ponto de equilíbrio</span><h3>Quanto preciso faturar para não ter prejuízo?</h3>
+      <p>O valor mínimo do mês, já com o seu <span style="white-space:nowrap">pró-labore</span> dentro. E quanto falta para chegar ao lucro que você quer.</p></div>
+    <div class="num">Neste exemplo, o mês empata com<strong>R$ 49.225</strong>Para lucrar R$ 6.000, precisa faturar R$ 58.935.</div>
+  </div>
+  <div class="q">
+    <div><span class="aba">Guia em PDF, 29 páginas</span><h3>E você não precisa entender de finanças</h3>
+      <p>O guia explica cada número em linguagem de consultório, ajuda a decidir se vale antecipar o cartão e traz um plano de 30 dias e uma rotina de 30 minutos por semana.</p></div>
+    <img class="guia" src="assets/guia.webp" width="520" height="736" alt="Capa do guia Para onde vai o dinheiro do consultório">
+  </div>
+</div></section>
+
+<section class="junto"><div class="w">
+  <h2>Por que levar junto com a planilha</h2>
+  <div class="par">
+    <div><small>O que você acabou de comprar</small><p>Mostra se cada procedimento dá lucro.</p></div>
+    <div><small>O que o Kit acrescenta</small><p>Mostra se o consultório inteiro fecha o mês com dinheiro na conta.</p></div>
+  </div>
+</div></section>
+
+<section class="of"><div class="w g">
+  <div>
+    <h2>Kit Gestão Financeira</h2>
+    <ul>
+      <li>Planilha com fluxo de caixa, resultado do mês e ponto de equilíbrio</li>
+      <li>Exemplo preenchido, para você ver funcionando antes de colocar os seus números</li>
+      <li>Guia em PDF de 29 páginas, com plano de 30 dias</li>
+    </ul>
+    <div class="foto"><img class="f" src="assets/fluxo.webp" width="1100" height="800" alt="Aba de fluxo de caixa do Kit, com os meses negativos em destaque"></div>
+  </div>
+  <div class="box" id="oferta">
+    <b>Adicione à sua compra por</b>
+    <div class="p"><span>R$</span>67</div>
+    <p class="nota">Pagamento único. Fora desta página, o Kit custa R$&nbsp;97.</p>
 
   <!-- HOTMART - Sales Funnel Widget -->
   <div id="hotmart-sales-funnel"></div>
@@ -66,8 +169,20 @@ fbq('init','1897781338237293');fbq('track','PageView');fbq('track','ViewContent'
   </script>
   <!-- HOTMART - Sales Funnel Widget -->
 
-  <p class="nota">Mesma garantia de 7 dias. Acesso enviado no mesmo e-mail da sua compra.</p>
-</main>
-<footer>Consultório Próspero. Material educativo de gestão.</footer>
+    <p class="nota">Vai no cartão que você acabou de usar, sem digitar de novo.</p>
+    <p class="nota">Garantia de 7 dias. O acesso chega no mesmo e-mail da sua compra.</p>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Antes de decidir</h2>
+  <dl>
+    <dt>Se eu recusar, perco a planilha que comprei?</dt><dd>Não. Sua compra já está confirmada e o acesso chega do mesmo jeito.</dd>
+    <dt>É assinatura?</dt><dd>Não. Você paga R$ 67 uma vez e baixa os arquivos.</dd>
+    <dt>Preciso lançar paciente por paciente?</dt><dd>Não. Dá para lançar o total do mês por forma de pagamento: PIX, débito, crédito e parcelado.</dd>
+  </dl>
+  <a class="ir" href="#oferta" style="background:var(--verde);color:var(--marfim)">Voltar para a oferta</a>
+</div></section>
+<footer>Consultório Próspero. Material educativo de gestão. Não substitui o seu contador.</footer>
 </body>
 </html>
