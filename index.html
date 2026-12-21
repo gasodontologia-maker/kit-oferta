@@ -90,7 +90,18 @@ footer{border-top:1px solid var(--areia);font-size:14px;padding:22px;text-align:
 </style>
 <!-- Meta Pixel -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','1897781338237293');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Kit Gestao Financeira - upsell',value:67,currency:'BRL'});</script>
+fbq('init','1897781338237293');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Kit Gestao Financeira - upsell',value:67,currency:'BRL'});
+(function(){try{
+var q=location.search||'',r=document.referrer||'';
+if(!q&&r.indexOf('hotmart')<0)return;
+var m=q.match(/(?:transaction|transaction_id|tx|hotmart_transaction)=([^&]+)/i);
+var id=m?decodeURIComponent(m[1]):'';
+var k='cp_purchase_'+(id||'x');
+if(localStorage.getItem(k))return;
+fbq('track','Purchase',{content_name:'Planilha de Precificacao',content_ids:['9306867'],content_type:'product',value:37,currency:'BRL'},id?{eventID:id}:{});
+localStorage.setItem(k,'1');
+}catch(e){}})();
+</script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1897781338237293&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel -->
 </head>
